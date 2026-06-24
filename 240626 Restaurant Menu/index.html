@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Stranded Cafe</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/x-icon" href="images/Food.png">
+        <!--fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header id="header-img">
+            <div class="container">
+                <h1 id="top-left">The Stranded Cafe</h1>
+                <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExajNtajh5bnN1OWQybWc1NGU3dGRreW81eDNyY2xkOGIzczljaTR0cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pVGsAWjzvXcZW4ZBTE/giphy.gif" alt="header">
+            </div>
+            <div class="main-select">
+                <nav class="main-select">
+                    <ul>
+                        <li><strong><a href="#menu">Menu</a></strong></li>
+                        <li><strong><a href="#order-form">Order</a></strong></li>
+                    </ul>
+                </nav>
+            </div>
+            <div>
+                <nav class="container-icons">
+                    <ul>
+                        <li><a href="#menu"><img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWpjd3p0Z2w1OG8wazFlcHhncDU1ODMxa2Fra3BoYWw1YWZlbHFhOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/N5B19awm2YvwMwf8JE/giphy.gif" alt="first"></a></li>
+                        <li><a href="#order-form"><img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3Y4MHRwdzQxNWlxNngwdGtjbHFyd3Vmd3FrMTkxd3k3Ym5scW9ieSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2xu5zpSV3oqKcCSZ49/giphy.gif" alt="second"></a></li>
+                        <li><a href="#" id="music-btn"><img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdW1oMHlqMHJpN3FzOWQ3ZTZ4bm42bmhsNXpuM2NpZGg5cHEzY2g5diZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/H3BXZ758Nd2Ane318b/giphy.gif" alt="music"></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section id="menu">
+                <h2>MENU</h2>
+                <div class="menu-wrapper">
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h3>Cold Drinks</h3>
+                            <figure class="figure-size">
+                                <img src="images/strawberry.png" alt="drinks">
+                                <figcaption>
+                                    <p><b>Strawberry Parfait</b></p>
+                                </figcaption>
+                                <p>The recipe for happiness is hidden within the flavor</p>
+                                <br>
+                                <p><b><i>$12</i></b></p>
+                            </figure>
+                        </article>
+                        <article class="menu-card">
+                            <h3>Breakfast</h3>
+                            <figure class="figure-size">
+                                <img src="images/bread.png" alt="food">
+                                <figcaption>
+                                    <p><b>Egg and Pancake</b></p>
+                                </figcaption>
+                                <p>Fills up your tummy with the right meal in the morning</p>
+                                <br>
+                                <p><b><i>$8</i></b></p>
+                            </figure>
+                        </article>
+                    </div>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <h3>Hot Drinks</h3>
+                            <figure class="figure-size">
+                                <img src="images/coffee.png" alt="drinks">
+                                <figcaption>
+                                    <p><b>Café au Lait</b></p>
+                                </figcaption>
+                                <p>Nothing is wrong with a little bit of coffee</p>
+                                <br>
+                                <p><b><i>$5</i></b></p>
+                            </figure>
+                        </article>
+                        <article class="menu-card">
+                            <h3>Lunch</h3>
+                            <figure class="figure-size">
+                                <img src="images/ramen.png" alt="food">
+                                <figcaption>
+                                    <p><b>Spicy Hot Ramen</b></p>
+                                </figcaption>
+                                <p>A savory taste you'll find nowhere else</p>
+                                <br>
+                                <p><b><i>$10</i></b></p>
+                            </figure>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <hr/>
+            <section id="order-form">
+                <h2>PLACE YOUR ORDER</h2>
+                <form action="" method="">
+                    <h3>THE STRANDED CAFE</h3>
+                    <br>
+                    <label>
+                        <p>Name :
+                            <input type="text" minlength="1" maxlength="20" required>
+                        </p>
+                    </label>
+                    <label for="">
+                        <p>What would you like?
+                            <input type="text" minlength="1" maxlength="20" required>
+                        </p>
+                    </label>
+                    <label for="">
+                        <p>Order Up : 
+                            <input type="number" min="1" max="10" required>
+                        </p>
+                    </label>
+                    <label for="drinks" required>
+                        <p>Drink Add-ons : </p>
+                        <input type="checkbox">Hazelnut syrup
+                        <input type="checkbox">Oreo Crumble
+                        <input type="checkbox">Vanilla Ice Cream
+                    </label>
+                    <label for="foods" required>
+                        <p>Food Add-ons : </p>
+                        <input type="checkbox">Nori
+                        <input type="checkbox">Beef Slice
+                        <input type="checkbox">Sausage
+                    </label>
+                    <br>
+                    <label for="special">
+                        <p>Special Request Just For You!</p>
+                        <textarea name="" id="" rows="10" cols="50" placeholder="Maybe Chocolate Macchiato?"></textarea>
+                    </label>
+                    <br>
+                    <label for="checkout">
+                        <input type="submit" id="submitted" value="Go To Checkout" required>
+                    </label>
+                </form>
+            </section>
+            <section>
+                <audio id="music" loop>
+                    <source src="grace.mp3" type="audio/mpeg">
+                </audio>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+    <br>
+    <footer>
+        <p>Made with love by Sterne❤️</p>
+        <li>Don't forget to pray and read the Bible.</li>
+        <br>
+        <li><marquee>So you are no longer a slave, but God’s child; and since you are his child, God has made you also an heir. - Galatians 4:7</marquee></li>
+    </footer>
+</html>
